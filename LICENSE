@@ -1,0 +1,155 @@
+TIGER NONCOMMERCIAL LICENSE
+Version 1.1 — 2026-11-30
+
+Required Notice: Copyright 2026 Yi-Hu-Yueh
+
+IMPORTANT: This is a custom software license. It is not the unmodified
+PolyForm Noncommercial license, and it is not an OSI-approved open-source
+license.
+
+1. Definitions
+
+"Licensor" means Yi-Hu-Yueh, to the extent this copyright holder owns
+or otherwise has authority to license the relevant rights in the
+Covered Software.
+
+"Covered Software" means the software and copyrightable portions that
+are expressly made available under this license, including any
+copyrightable modifications or derivative works based on those portions.
+
+"You" means an individual or legal entity exercising rights under
+this license.
+
+"Modification" means a change to the Covered Software or a derivative
+work based on its copyrightable portions. Independent software that
+merely communicates with the Covered Software through an interface,
+or is distributed alongside it without becoming a derivative work,
+is not automatically a Modification.
+
+"Commercial Use" means using, copying, modifying, distributing,
+providing access to, or otherwise exploiting the Covered Software or
+a Modification for direct or indirect monetary compensation, business
+advantage, revenue generation, or other commercial benefit. Examples
+include selling or licensing software for a fee; offering a paid or
+revenue-generating hosted service; charging for development,
+customization, integration, deployment, maintenance, or support using
+the Covered Software; using it in revenue-generating business
+operations; and using it to create software or other deliverables for
+paying customers. Charging no fee for the Covered Software itself does
+not necessarily make a commercial activity noncommercial.
+
+"Noncommercial Use" means use that does not constitute Commercial Use.
+An organization's name or legal status does not by itself determine
+whether an activity is commercial or noncommercial.
+
+2. Noncommercial License Grant
+
+Subject to compliance with this license, the Licensor grants You a
+nonexclusive, worldwide, royalty-free copyright license to run, copy,
+study, modify, and distribute the Covered Software and Modifications
+for Noncommercial Use. You may make and retain private modifications.
+No payment to the Licensor and no advance permission are required for
+activities within this noncommercial grant.
+
+This license does not grant Commercial Use rights. Those rights are
+reserved unless and until a separate written agreement described in
+Section 5 has been executed.
+
+3. No Obligation to Publish Modified Source Code
+
+You are NOT required to make Your Modifications or their source code
+public, even after running, testing, or using a modified version.
+You may keep modifications private indefinitely and may distribute a
+noncommercial modified version in source-code or executable form,
+subject to the notice and licensing conditions in Section 4.
+This license does not require a public repository, a source-code URL,
+or delivery of source code merely because You modified the software.
+
+4. Distribution, Notices, and License Continuity
+
+If You distribute the Covered Software or a Modification, whether in
+source or executable form, You must:
+
+(a) include a copy of this license with the distribution;
+(b) preserve the Required Notice above and existing copyright,
+    attribution, and third-party-license notices;
+(c) identify that changes have been made, if distributing a
+    Modification; and
+(d) offer the copyrightable parts of the Covered Software included
+    in the distributed copy, and the Modification as a derivative
+    work, under this same license for Noncommercial Use, except to
+    the extent a separate written agreement with all relevant rights
+    holders authorizes otherwise.
+
+You retain copyright in original contributions You make, but this
+license does not authorize You to relicense the Licensor's original
+copyrightable code under terms that permit Commercial Use. Nothing in
+this section requires You to disclose or publish private source code.
+
+5. Commercial Use: Prior Written Consent and Revenue Sharing
+
+Before any Commercial Use, You must obtain the Licensor's prior written
+consent AND enter into a separate written commercial licensing and
+revenue-sharing agreement signed by the Licensor and the commercial
+user. That agreement must specify the Licensor's financial
+participation, including the agreed revenue- or profit-sharing rate
+or method, calculation base, reporting requirements, payment terms,
+and the scope and duration of authorized commercial activities.
+
+This license sets no automatic percentage, fee, or payment amount.
+The parties must negotiate and agree on those terms in writing before
+Commercial Use begins. No commercial permission is granted merely
+because You asked for permission, started negotiations, made an
+unaccepted payment, or received informal or oral approval.
+
+The Licensor may grant or refuse commercial permission at the
+Licensor's discretion for rights the Licensor controls. Commercial
+permission for third-party contributions, where necessary, must also
+be obtained from their relevant rights holders.
+
+6. Third-Party Rights and Generated Outputs
+
+This license grants only rights the Licensor is authorized to grant.
+Third-party components remain subject to their own licenses and rights.
+
+Data, documents, applications, and other outputs created using the
+Covered Software are not automatically subject to this license solely
+because they are outputs. However, copyrightable portions of the
+Covered Software actually incorporated into an output remain subject
+to applicable rights and restrictions. Using the Covered Software to
+create deliverables for paying customers, or otherwise to generate
+commercial revenue, remains Commercial Use requiring the separate
+written agreement in Section 5, even if an output does not itself
+contain Covered Software code.
+
+7. No Independent Sublicensing or Trademark Rights
+
+This license does not grant a right to sublicense the Licensor's
+copyrightable code under different terms. It grants no trademark,
+brand, or logo rights except as necessary to preserve required
+notices and accurately identify the software's origin.
+
+8. Termination and Cure
+
+Rights granted by this license terminate upon a violation of its
+conditions. Following written notice of a first violation, rights may
+be reinstated if You stop the violation and remedy its practical
+consequences to the extent possible within 30 calendar days after
+notice. Reinstatement does not release liability for earlier
+violations. Rights not expressly granted remain reserved.
+
+9. No Warranty; Limitation of Liability
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE COVERED SOFTWARE
+IS PROVIDED "AS IS", WITHOUT WARRANTIES OF ANY KIND, EXPRESS OR
+IMPLIED. TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE LICENSOR
+IS NOT LIABLE FOR DAMAGES ARISING FROM THE COVERED SOFTWARE OR THIS
+LICENSE.
+
+10. Statutory Rights
+
+Nothing in this license restricts rights that applicable law allows
+You to exercise without the Licensor's permission, including
+applicable copyright exceptions and limitations.
+
+END OF LICENSE
