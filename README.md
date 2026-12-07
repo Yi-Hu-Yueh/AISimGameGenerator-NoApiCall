@@ -6,6 +6,13 @@
 
 從手搖飲店、工廠、農場，到城堡防衛與海域探險，同一套引擎依規格呈現不同玩法。每一回合由你配置資源、選擇行動，觀察決策帶來的變化。
 
+# AI理解白話需求，無需額外呼叫LLM的tokens費用，每個月幾十美金，無限制開發
+
+用AI寫程式，費用分兩種:
+1. 依據帳戶，每個星期，有一定的用量，例如使用Codex。
+2. 在程式中，呼叫AI，即API呼叫，依據tokens，每次呼叫都要付費。
+
+我的平台，每個月只要幾十美金，就可以無限量使用。但是寫的程式有限制類型，目前實作ERP Generator、與WebSite Generator。另外，回合制經營模擬遊戲（Turn-Based Management Simulation）
 ## 主要功能
 
 - **回合決策與資源管理**：支援行動成本、參數、升級、解鎖、隨機事件與勝敗判定，由本機 Python 引擎統一計算。
@@ -13,6 +20,14 @@
 - **自動存檔與續玩**：成功操作後自動保存至 SQLite，支援手動存檔、備份與從歷史存檔建立新場次。
 
 本機結構與規則驗證不等於確認玩法已完整符合白話需求；仍需實際試玩與確認。
+
+## 60 秒遊戲介紹影片
+
+從幽靈海域的資源管理、聲納升級與探索決策，到回合結算、存檔與火星殖民防線，最後展示寶藏達標、確認撤離及勝利結算。影片為 1920 × 1080、30 FPS，包含中文旁白、繁體中文字幕與配樂。
+
+[![觀看 60 秒遊戲介紹影片：資源管理、探索、回合結算與撤離勝利](docs/images/game-promo-60s.jpg)](https://github.com/Yi-Hu-Yueh/AISimGameGenerator-NoApiCall/raw/refs/heads/main/docs/videos/Game_Generator_Promo_60s_1080p.mp4)
+
+[點此觀看／下載完整影片（MP4，60 秒）](https://github.com/Yi-Hu-Yueh/AISimGameGenerator-NoApiCall/raw/refs/heads/main/docs/videos/Game_Generator_Promo_60s_1080p.mp4)
 
 ## 本專案操作畫面
 
@@ -52,3 +67,4 @@
 - **散布條件**：須隨附完整授權、保留著作權及相關聲明；分享修改版本時須標示已修改，並遵守原授權條件。
 
 此為自訂的非商業授權，並非 OSI 認可的開源授權；完整條款以 [LICENSE](LICENSE) 為準。
+
