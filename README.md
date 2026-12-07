@@ -27,6 +27,21 @@
 
 本機結構與規則驗證不等於確認玩法已完整符合白話需求；仍需實際試玩與確認。
 
+## 本專案操作畫面
+
+以下兩張均為本專案實際介面，點選圖片可放大。
+
+<table>
+  <tr>
+    <th width="50%">遊戲庫：選擇不同經營世界</th>
+    <th width="50%">手搖飲遊戲：場景、資源與決策</th>
+  </tr>
+  <tr>
+    <td valign="top"><a href="docs/images/game-library.jpg"><img src="docs/images/game-library.jpg" alt="AISimGameGenerator 遊戲庫，展示手搖飲、工廠與農場遊戲入口" width="100%"></a></td>
+    <td valign="top"><a href="docs/images/tea-gameplay.jpg"><img src="docs/images/tea-gameplay.jpg" alt="手搖飲遊戲實際畫面，包含街邊店鋪場景、現金與原料、行動、升級及歷史圖表" width="100%"></a></td>
+  </tr>
+</table>
+
 ## 目前提供內容
 
 此倉庫目前提供產品介紹與操作截圖，尚未提供生成器安裝包或完整原始碼下載。
