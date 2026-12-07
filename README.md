@@ -42,11 +42,18 @@
   </tr>
 </table>
 
-## 目前提供內容
+## 遊戲下載
 
-此倉庫目前提供產品介紹與操作截圖，尚未提供生成器安裝包或完整原始碼下載。
+以下 **2 個壓縮檔皆包含遊戲執行檔（EXE）與使用說明（Word 操作手冊）**。
 
-獨立遊戲 EXE 匯出已完成本機建置與執行測試；乾淨、未安裝 Python 的 Windows 環境驗證仍待完成。
+| 遊戲 | 下載 | 壓縮檔內容 |
+| --- | --- | --- |
+| 地球毀滅－火星殖民與怪物生存戰 | [下載 ZIP](https://github.com/Yi-Hu-Yueh/AISimGameGenerator-NoApiCall/raw/refs/heads/main/---%E5%9C%B0%E7%90%83%E6%AF%80%E6%BB%85%EF%BC%8D%E7%81%AB%E6%98%9F%E6%AE%96%E6%B0%91%E8%88%87%E6%80%AA%E7%89%A9%E7%94%9F%E5%AD%98%E6%88%B0.zip) | 遊戲 EXE ＋ 遊戲操作手冊 |
+| 幽靈海域－八日尋寶大逃亡 | [下載 ZIP](https://github.com/Yi-Hu-Yueh/AISimGameGenerator-NoApiCall/raw/refs/heads/main/---%E5%B9%BD%E9%9D%88%E6%B5%B7%E5%9F%9F%EF%BC%8D%E5%85%AB%E6%97%A5%E5%B0%8B%E5%AF%B6%E5%A4%A7%E9%80%83%E4%BA%A1-r1.zip) | 遊戲 EXE ＋ 遊戲操作手冊 |
+
+下載後請先完整解壓縮，閱讀壓縮檔內的操作手冊，再執行遊戲 EXE。
+
+生成器安裝包與完整原始碼尚未提供。獨立遊戲 EXE 匯出已完成本機建置與執行測試；乾淨、未安裝 Python 的 Windows 環境驗證仍待完成。
 
 ## 授權方式
 
